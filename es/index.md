@@ -19,13 +19,35 @@ URL: https://abiliocaetano.online/spain-business-partner/es/
 
 Un Country Partner es un interlocutor senior y externo que representa los intereses de un inversor o empresa extranjera en España: entiende el problema, decide qué especialistas hacen falta (legales, técnicos, fiscales, medioambientales), los coordina y responde ante el cliente hasta que el asunto se resuelve. No sustituye a abogados ni ingenieros; dirige el conjunto bajo una única lógica ejecutiva.
 
+## Qué aporta a tu proyecto
+
+- **Una sola persona a la que llamar.** Conoce el proyecto entero: no repites el contexto a cinco asesores ni esperas a que se pongan de acuerdo.
+- **España leída antes de invertir.** Administración, permisos, suelo, energía, agua y seguros: detecta lo que puede bloquear o encarecer el proyecto antes de comprometer capital.
+- **Los especialistas adecuados, en días.** Abogados, ingenieros, laboratorios, aseguradoras o técnicos que conoce y ha visto trabajar; si no están en su red, los busca.
+- **Reacción cuando algo se tuerce.** Requerimientos con siete días de plazo, coberturas que nadie quiere dar, verificaciones urgentes.
+- **Criterio de empresario.** Construye y opera empresas en España y dice qué haría si el proyecto fuera suyo, también cuando la respuesta es «no».
+- **Costes bajo control.** Nada se activa sin alcance y presupuesto aprobados por el cliente.
+
+## Para quién es
+
+- **Inversor o fondo internacional** que va a comprar, construir o entrar en una operación en España: validar la operación, anticipar permisos y riesgos y coordinar la ejecución.
+- **Empresa industrial o tecnológica** que quiere abrir una planta, una sede o una actividad regulada sin equipo local: elegir emplazamiento, ordenar autorizaciones y montar el equipo de especialistas.
+- **Compañía que ya opera en España** con un proyecto atascado: desbloquearlo, reordenar prioridades y llevarlo a término.
+
 ## Método
 
-1. **Listen. Entender el problema real.** Qué quieres conseguir, qué se ha torcido, qué plazo tienes y qué decisión necesitas tomar.
-2. **Triage. Separar ruido de riesgo.** Qué puede bloquear, retrasar, encarecer o hacer inviable el proyecto y qué se resuelve sin consumir tu atención.
-3. **Mobilise. Activar la capacidad correcta.** Abogados, ingeniería, medio ambiente, seguros, fiscalidad, laboratorio, real estate u otro especialista.
-4. **Control. Coordinar y validar.** Centraliza la conversación estratégica y evita que cada proveedor optimice solo su parcela.
-5. **Decide. Convertir complejidad en una decisión.** Opciones, riesgos y recomendación en lenguaje de negocio.
+1. **Escuchar. Entender el problema real.** Qué quieres conseguir, qué se ha torcido, qué plazo tienes y qué decisión necesitas tomar.
+2. **Priorizar. Separar ruido de riesgo.** Qué puede bloquear, retrasar, encarecer o hacer inviable el proyecto y qué se resuelve sin consumir tu atención.
+3. **Movilizar. Activar la capacidad correcta.** Abogados, ingeniería, medio ambiente, seguros, fiscalidad, laboratorio, real estate u otro especialista.
+4. **Controlar. Coordinar y validar.** Centraliza la conversación estratégica y evita que cada proveedor optimice solo su parcela.
+5. **Decidir. Convertir complejidad en una decisión.** Opciones, riesgos y recomendación en lenguaje de negocio.
+
+## Los primeros 90 días
+
+1. **Semana 1 · Entender y mapear.** Sesión a fondo sobre objetivo, decisores y riesgos. Resultado: mapa del proyecto.
+2. **Semanas 2–4 · Priorizar y activar.** Qué urge y qué puede esperar; activación de especialistas con alcance y presupuesto aprobados. Resultado: plan de prioridades.
+3. **Meses 2–3 · Ejecutar y controlar.** Revisión quincenal, contacto directo y seguimiento de cada frente. Resultado: decisiones a tiempo.
+4. **Día 90 · Balance y siguiente fase.** Mandato inicial de seis meses, renovable por trimestres.
 
 ## Por qué importa coordinar desde el principio
 

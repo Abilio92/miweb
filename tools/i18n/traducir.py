@@ -68,14 +68,25 @@ def plantilla():
     return open(os.path.join(AQUI, "plantilla.html"), encoding="utf-8").read()
 
 def extraer():
-    vistos = {}
+    """Ids estables: un texto que ya existía conserva su id; los nuevos reciben ids a partir del mayor.
+    Así añadir o quitar bloques no desplaza las traducciones existentes."""
+    ruta = os.path.join(AQUI, "textos.es.json")
+    previos = json.load(open(ruta, encoding="utf-8")) if os.path.exists(ruta) else {}
+    por_texto = {t: i for i, t in previos.items()}
+    siguiente = max((int(i) for i in previos), default=0) + 1
+    textos, nuevos = {}, []
     def f(t):
-        vistos.setdefault(t, str(len(vistos) + 1))
+        nonlocal siguiente
+        if t in textos.values():
+            return t
+        i = por_texto.get(t)
+        if i is None:
+            i = str(siguiente); siguiente += 1; nuevos.append(i)
+        textos[i] = t
         return t
     recorrer(plantilla(), f)
-    textos = {i: t for t, i in vistos.items()}
-    json.dump(textos, open(os.path.join(AQUI, "textos.es.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    print(len(textos), "textos ->", os.path.join(AQUI, "textos.es.json"))
+    json.dump(textos, open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print(len(textos), "textos ->", ruta, "| nuevos:", ", ".join(nuevos) or "ninguno")
 
 def url(lang):
     return SITE + BASE + IDIOMAS[lang]["ruta"]

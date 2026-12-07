@@ -10,11 +10,17 @@ YOUR COUNTRY PARTNER IN SPAIN
 
 If you are going to invest, open, acquire, build or expand a business in Spain, I act as your Country Partner: a senior counterpart who understands the problem, mobilises whoever is needed and stays by your side until it is solved.
 
-Tell me about your project What having me on your side means
+Tell me about your project What I bring you
 
-Direct contact with me WhatsApp · phone · email Vetted network of specialists English as working language
+- Direct contact with me
 
-THE PROMISE When something goes wrong in Spain, I’m the person you call.
+- WhatsApp · phone · email
+
+- Vetted network of specialists
+
+- English as working language
+
+MY PROMISE When something goes wrong in Spain, I’m the person you call.
 
 +2 M€ Combined revenue across the ecosystem
 
@@ -23,6 +29,80 @@ THE PROMISE When something goes wrong in Spain, I’m the person you call.
 4,9 / 5 Professional rating
 
 12 Published reviews
+
+WHAT I BRING YOU
+
+## What changes in your project when you have me on your side.
+
+Six concrete things you will notice from the first week. No filler reports, no layers of intermediaries.
+
+### One person to call
+
+I know your whole project. You don’t repeat the context to five advisers or wait for them to agree with each other.
+
+One conversation, not five.
+
+### Spain read before you invest
+
+Public administration, permits, land, energy, water and insurance: I spot what could block or raise the cost of the project before you commit capital.
+
+Fewer surprises, decisions on time.
+
+### The right specialists, within days
+
+Lawyers, engineers, laboratories, insurers or technical experts I know and have seen at work. If they aren’t in my network, I find them for you.
+
+The right team, without you having to look for it.
+
+### A response when things go wrong
+
+A request with a seven-day deadline, cover nobody wants to provide, an urgent verification. You call me and I move resources.
+
+Problems solved before they escalate.
+
+### An entrepreneur’s judgement, not a report’s
+
+I build and run companies in Spain. I tell you what I would do if the project were mine, including when the answer is “no”.
+
+Clear recommendations, in business language.
+
+### Costs under control
+
+Nothing starts without a scope and budget you have approved. No surprise invoices, no commitments you didn’t decide.
+
+You always know what you pay for and why.
+
+WHO IT IS FOR
+
+## If you recognise yourself in one of these cases, let’s talk.
+
+INVESTMENT
+
+### International investor or fund
+
+You are about to buy, build or enter a deal in Spain and need someone who knows the ground and defends your interests.
+
+I help you validate the deal, anticipate permits and risks and coordinate execution.
+
+SETTING UP
+
+### Industrial or technology company
+
+You want to open a plant, an office or a regulated activity and you don’t yet have a local team to run it.
+
+I help you choose the site, sort out the permits and build the team of specialists.
+
+UNBLOCKING
+
+### Company already operating in Spain
+
+You have a stalled project: a permit that won’t come through, insurance nobody will provide, a supplier who doesn’t respond.
+
+I help you unblock it, reset priorities and see it through.
+
+Your case doesn’t fit exactly? Tell me anyway.
+
+Tell me about your case
 
 IN SHORT
 
@@ -98,7 +178,7 @@ Source · BOE ↗
 
 INVESTMENT →SITE →ENERGY →PERMITS →CONSTRUCTION →OPERATION
 
-06 · COUNTRY PARTNER METHOD
+COUNTRY PARTNER METHOD
 
 You don't need more layers.You need someone who takes ownership.
 
@@ -162,27 +242,43 @@ Site Energy Water FDI Tax Permitting Environmental Engineering Insurance Talent 
 
 YOU You don't coordinate twelve suppliers. You call me.
 
-WHAT WORKING TOGETHER LOOKS LIKE
+HOW WE START
 
-## An ongoing relationship, not a report that ends up in your inbox.
+## This is what your first 90 days with me look like.
 
-### We align.
+An ongoing relationship, not a report that ends up in your inbox. This is what happens from the moment you call me.
 
-I understand the investment, the goal, who decides, what is at stake and what each party expects.
+- Week 1
 
-INITIAL MANDATE · 6 MONTHS
+### Understand and map
 
-### We talk for real.
+An in-depth session to understand the goal, who decides and what is at stake. We come out with a map of decisions, risks and people.
 
-A strategic review every two weeks and direct contact by phone, WhatsApp and email. If something important comes up, we don't wait for the next meeting.
+You get: the project map
 
-SENIOR ACCESS · NO JUNIOR LAYERS
+- Weeks 2–4
 
-### We move Spain.
+### Prioritise and activate
 
-I bring in, coordinate and validate the people needed so your project moves forward and you keep one single executive conversation.
+I sort out what is urgent and what can wait, and bring in the specialists needed with a scope and budget you have approved.
 
-RENEWAL · QUARTERLY
+You get: a priority plan
+
+- Months 2–3
+
+### Execute and control
+
+A fortnightly review, direct contact by phone, WhatsApp and email, and follow-up on every front so that everyone pushes towards the same goal.
+
+You get: decisions on time
+
+- Day 90
+
+### Review and next phase
+
+We go over what has been achieved and what comes next. The initial mandate is six months, then it renews quarterly.
+
+Initial mandate · 6 months
 
 WHEN THINGS GET COMPLICATED
 
@@ -206,7 +302,7 @@ On a project with an extremely tight schedule, we had to understand the requirem
 
 What they needed: speed with judgement, not another meeting.
 
-INNOVATION / DNSH
+INNOVATION · DNSH
 
 ### “We need an independent verification within days.”
 
@@ -458,7 +554,7 @@ The network, the negotiations and the coordination are part of the value of the 
 
 ✕ You need a stand-alone supplier, not a Country Partner.
 
-13 · WHO IS BEHIND THIS
+WHO IS BEHIND THIS
 
 ## Abilio Caetano
 

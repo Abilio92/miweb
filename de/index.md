@@ -10,11 +10,17 @@ IHR COUNTRY PARTNER IN SPANIEN
 
 Wenn Sie in Spanien investieren, ein Unternehmen gründen, übernehmen, bauen oder expandieren wollen, bin ich Ihr Country Partner: ein erfahrener Ansprechpartner, der das Problem versteht, die richtigen Leute mobilisiert und an Ihrer Seite bleibt, bis es gelöst ist.
 
-Erzählen Sie mir von Ihrem Projekt Was es heißt, mich an Ihrer Seite zu haben
+Erzählen Sie mir von Ihrem Projekt Was ich Ihnen bringe
 
-Direkter Kontakt mit mir WhatsApp · Telefon · E-Mail Geprüftes Spezialistennetzwerk Arbeitssprache Englisch
+- Direkter Kontakt mit mir
 
-DAS VERSPRECHEN Wenn in Spanien etwas schiefläuft, bin ich derjenige, den Sie anrufen.
+- WhatsApp · Telefon · E-Mail
+
+- Geprüftes Spezialistennetzwerk
+
+- Arbeitssprache Englisch
+
+MEIN VERSPRECHEN Wenn in Spanien etwas schiefläuft, bin ich die Person, die Sie anrufen.
 
 +2 M€ Kumulierter Umsatz des Ökosystems
 
@@ -23,6 +29,80 @@ DAS VERSPRECHEN Wenn in Spanien etwas schiefläuft, bin ich derjenige, den Sie a
 4,9 / 5 Berufliche Bewertung
 
 12 Veröffentlichte Empfehlungen
+
+WAS ICH IHNEN BRINGE
+
+## Was sich in Ihrem Projekt ändert, wenn ich an Ihrer Seite stehe.
+
+Sechs konkrete Dinge, die Sie ab der ersten Woche merken. Keine Füllberichte, keine Ebenen von Zwischenhändlern.
+
+### Eine einzige Person, die Sie anrufen
+
+Ich kenne Ihr gesamtes Projekt. Sie müssen den Kontext nicht fünf Beratern erklären und nicht warten, bis diese sich einigen.
+
+Ein Gespräch statt fünf.
+
+### Spanien verstehen, bevor Sie investieren
+
+Verwaltung, Genehmigungen, Grundstück, Energie, Wasser und Versicherungen: Ich erkenne, was das Projekt blockieren oder verteuern kann, bevor Sie Kapital binden.
+
+Weniger Überraschungen, rechtzeitige Entscheidungen.
+
+### Die richtigen Spezialisten, in wenigen Tagen
+
+Anwälte, Ingenieure, Labore, Versicherer oder Fachleute, die ich kenne und bei der Arbeit erlebt habe. Sind sie nicht in meinem Netzwerk, suche ich sie für Sie.
+
+Das richtige Team, ohne dass Sie suchen müssen.
+
+### Reaktion, wenn etwas schiefläuft
+
+Eine Behördenanforderung mit sieben Tagen Frist, eine Deckung, die niemand geben will, eine dringende Prüfung. Sie rufen mich an und ich setze Ressourcen in Bewegung.
+
+Probleme gelöst, bevor sie eskalieren.
+
+### Unternehmerisches Urteil statt Berichte
+
+Ich baue und führe Unternehmen in Spanien. Ich sage Ihnen, was ich tun würde, wenn es mein Projekt wäre – auch wenn die Antwort „nein“ lautet.
+
+Klare Empfehlungen in der Sprache des Geschäfts.
+
+### Kosten unter Kontrolle
+
+Nichts startet ohne Umfang und Budget, die Sie freigegeben haben. Keine Überraschungsrechnungen, keine Verpflichtungen, die Sie nicht beschlossen haben.
+
+Sie wissen immer, wofür Sie zahlen und warum.
+
+FÜR WEN ES IST
+
+## Wenn Sie sich in einem dieser Fälle wiedererkennen, sprechen wir.
+
+INVESTITION
+
+### Internationaler Investor oder Fonds
+
+Sie wollen in Spanien kaufen, bauen oder in eine Transaktion einsteigen und brauchen jemanden, der das Terrain kennt und Ihre Interessen vertritt.
+
+Ich helfe Ihnen, die Transaktion zu prüfen, Genehmigungen und Risiken vorwegzunehmen und die Umsetzung zu koordinieren.
+
+ANSIEDLUNG
+
+### Industrie- oder Technologieunternehmen
+
+Sie möchten ein Werk, einen Standort oder eine regulierte Tätigkeit eröffnen und haben noch kein lokales Team, das es umsetzt.
+
+Ich helfe Ihnen, den Standort zu wählen, die Genehmigungen zu ordnen und das Spezialistenteam aufzubauen.
+
+LÖSUNG
+
+### Unternehmen, das bereits in Spanien tätig ist
+
+Ihr Projekt steckt fest: eine Genehmigung, die nicht kommt, eine Versicherung, die niemand gibt, ein Lieferant, der nicht reagiert.
+
+Ich helfe Ihnen, es zu lösen, Prioritäten neu zu ordnen und es zu Ende zu bringen.
+
+Ihr Fall passt nicht genau? Erzählen Sie ihn mir trotzdem.
+
+Erzählen Sie mir Ihren Fall
 
 KURZ GESAGT
 
@@ -98,7 +178,7 @@ Quelle · BOE ↗
 
 INVESTITION →STANDORT →ENERGIE →GENEHMIGUNGEN →BAU →BETRIEB
 
-06 · COUNTRY PARTNER METHODE
+COUNTRY-PARTNER-METHODE
 
 Sie brauchen keine weiteren Ebenen.Sie brauchen jemanden, der Verantwortung übernimmt.
 
@@ -110,33 +190,33 @@ SIE RUFEN MICH AN
 
 BUSINESS RECHT TECHNIK RISIKO
 
-01 · LISTEN — Was ist wirklich los?
+01 · ZUHÖREN — Was passiert wirklich?
 
-01 · LISTEN
+01 · ZUHÖREN
 
 ### Das eigentliche Problem verstehen.
 
 Ich gehe nicht von einem Standard-Deliverable aus, sondern davon, was Sie erreichen wollen, was schiefgelaufen ist, wie viel Zeit Sie haben und welche Entscheidung ansteht.
 
-02 · TRIAGE
+02 · PRIORISIEREN
 
 ### Rauschen von Risiko trennen.
 
 Ich identifiziere, was das Projekt blockieren, verzögern, verteuern oder unmöglich machen kann – und was sich lösen lässt, ohne Ihre Aufmerksamkeit zu binden.
 
-03 · MOBILISE
+03 · MOBILISIEREN
 
 ### Die richtige Kompetenz aktivieren.
 
 Anwalt, Engineering, Umwelt, Versicherung, Steuern, Labor, Immobilien oder ein Spezialist, der noch nicht in unserem Netzwerk ist.
 
-04 · CONTROL
+04 · STEUERN
 
 ### Koordinieren und prüfen.
 
 Ich bündle das strategische Gespräch, halte nach und verhindere, dass jeder Dienstleister nur sein eigenes kleines Stück optimiert.
 
-05 · DECIDE
+05 · ENTSCHEIDEN
 
 ### Aus Komplexität eine Entscheidung machen.
 
@@ -162,27 +242,43 @@ Standort Energie Wasser FDI Steuern Genehmigung Umwelt Engineering Versicherung 
 
 SIE Sie koordinieren nicht zwölf Dienstleister. Sie rufen mich an.
 
-WIE DIE ZUSAMMENARBEIT AUSSIEHT
+WIE WIR BEGINNEN
 
-## Eine fortlaufende Beziehung, kein Bericht, der in Ihrem Posteingang endet.
+## So sehen Ihre ersten 90 Tage mit mir aus.
 
-### Wir stimmen uns ab.
+Eine fortlaufende Zusammenarbeit, kein Bericht, der in Ihrem Posteingang endet. Das passiert, sobald Sie mich anrufen.
 
-Ich verstehe die Investition, das Ziel, wer entscheidet, was auf dem Spiel steht und was jede Seite erwartet.
+- Woche 1
 
-ERSTMANDAT · 6 MONATE
+### Verstehen und kartieren
 
-### Wir reden Klartext.
+Eine ausführliche Sitzung, um Ziel, Entscheider und Einsatz zu verstehen. Am Ende steht eine Landkarte der Entscheidungen, Risiken und Beteiligten.
 
-Strategische Abstimmung alle zwei Wochen und direkter Kontakt per Telefon, WhatsApp und E-Mail. Wenn etwas Wichtiges passiert, warten wir nicht auf das nächste Meeting.
+Sie erhalten: die Projektlandkarte
 
-SENIOR-ZUGANG · KEINE JUNIOR-EBENEN
+- Wochen 2–4
 
-### Wir bewegen Spanien.
+### Priorisieren und aktivieren
 
-Ich aktiviere, koordiniere und prüfe die nötigen Personen, damit Ihr Projekt vorankommt und Sie ein einziges Gespräch auf Führungsebene führen.
+Ich ordne, was dringend ist und was warten kann, und aktiviere die nötigen Spezialisten mit von Ihnen freigegebenem Umfang und Budget.
 
-VERLÄNGERUNG · QUARTALSWEISE
+Sie erhalten: einen Prioritätenplan
+
+- Monate 2–3
+
+### Umsetzen und steuern
+
+Zweiwöchentliche Besprechung, direkter Kontakt per Telefon, WhatsApp und E-Mail und Nachverfolgung jeder Baustelle, damit alle in dieselbe Richtung ziehen.
+
+Sie erhalten: rechtzeitige Entscheidungen
+
+- Tag 90
+
+### Bilanz und nächste Phase
+
+Wir ziehen Bilanz über das Erreichte und das Kommende. Das Erstmandat läuft sechs Monate und verlängert sich danach quartalsweise.
+
+Erstmandat · 6 Monate
 
 WENN ES KOMPLIZIERT WIRD
 
@@ -198,7 +294,7 @@ Ein Unternehmen brauchte Deckungen, die der klassische Markt nicht anbot. Wir su
 
 Was sie brauchten: jemanden, der wusste, wo man sucht und wie man es bewegt.
 
-UMWELTGENEHMIGUNG
+UMWELTGENEHMIGUNGEN
 
 ### „Die Behörde verlangt ein Ausbreitungsmodell. Wir haben sieben Tage.“
 
@@ -206,7 +302,7 @@ Bei einem Projekt mit extrem engem Zeitplan galt es, die Anforderung zu verstehe
 
 Was sie brauchten: Tempo mit Urteilsvermögen, nicht noch ein Meeting.
 
-INNOVATION / DNSH
+INNOVATION · DNSH
 
 ### „Wir brauchen innerhalb weniger Tage eine unabhängige Prüfung.“
 
@@ -396,13 +492,13 @@ WIE DAS HONORAR AUFGEBAUT IST
 
 ### Drei Ebenen. Jede vergütet etwas anderes.
 
-#### Monatliches Mandat
+#### Monatsmandat
 
 Ab 3.000 €/Monat
 
 Vergütet Zugang, Urteilsvermögen, Verfügbarkeit und die laufende Steuerung des Mandats.
 
-#### Execution Workstreams
+#### Umsetzungsleistungen
 
 Nach Bedarf
 
@@ -458,7 +554,7 @@ Das Netzwerk, die Verhandlungen und die Koordination sind Teil des Werts des Man
 
 ✕ Sie brauchen einen einzelnen Dienstleister, keinen Country Partner.
 
-13 · WER DAHINTERSTEHT
+WER DAHINTERSTEHT
 
 ## Abilio Caetano
 

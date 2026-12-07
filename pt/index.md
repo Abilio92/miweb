@@ -10,11 +10,17 @@ O SEU COUNTRY PARTNER EM ESPANHA
 
 Se vai investir, abrir, comprar, construir ou expandir um negócio em Espanha, atuo como o seu Country Partner: um interlocutor sénior que compreende o problema, mobiliza quem for preciso e fica ao seu lado até o resolver.
 
-Fale-me do seu projeto O que significa ter-me do seu lado
+Fale-me do seu projeto O que lhe trago
 
-Contacto direto comigo WhatsApp · telefone · e-mail Rede de especialistas validada Inglês como língua de trabalho
+- Contacto direto comigo
 
-A PROMESSA Quando algo corre mal em Espanha, sou eu a pessoa a quem liga.
+- WhatsApp · telefone · e-mail
+
+- Rede de especialistas validada
+
+- Inglês como língua de trabalho
+
+A MINHA PROMESSA Quando algo corre mal em Espanha, sou a pessoa a quem liga.
 
 +2 M€ Faturação acumulada do ecossistema
 
@@ -23,6 +29,80 @@ A PROMESSA Quando algo corre mal em Espanha, sou eu a pessoa a quem liga.
 4,9 / 5 Avaliação profissional
 
 12 Recomendações publicadas
+
+O QUE LHE TRAGO
+
+## O que muda no seu projeto quando me tem do seu lado.
+
+Seis coisas concretas que vai notar desde a primeira semana. Sem relatórios de enchimento nem camadas de intermediários.
+
+### Uma só pessoa a quem ligar
+
+Conheço o seu projeto por inteiro. Não repete o contexto a cinco consultores nem espera que se ponham de acordo entre eles.
+
+Uma conversa, não cinco.
+
+### Espanha lida antes de investir
+
+Administração, licenças, terrenos, energia, água e seguros: identifico o que pode bloquear ou encarecer o projeto antes de comprometer capital.
+
+Menos surpresas, decisões a tempo.
+
+### Os especialistas certos, em dias
+
+Advogados, engenheiros, laboratórios, seguradoras ou técnicos que conheço e que já vi trabalhar. Se não estiverem na minha rede, procuro-os por si.
+
+A equipa certa, sem ter de a procurar.
+
+### Reação quando algo corre mal
+
+Um pedido com sete dias de prazo, uma cobertura que ninguém quer dar, uma verificação urgente. Liga-me e eu mobilizo recursos.
+
+Problemas resolvidos antes de escalarem.
+
+### Critério de empresário, não de relatório
+
+Construo e opero empresas em Espanha. Digo-lhe o que faria se o projeto fosse meu, também quando a resposta é «não».
+
+Recomendações claras, em linguagem de negócio.
+
+### Custos sob controlo
+
+Nada avança sem âmbito e orçamento aprovados por si. Sem faturas surpresa nem compromissos que não tenha decidido.
+
+Sabe sempre o que paga e porquê.
+
+PARA QUEM É
+
+## Se se revê num destes casos, falemos.
+
+INVESTIMENTO
+
+### Investidor ou fundo internacional
+
+Vai comprar, construir ou entrar numa operação em Espanha e precisa de alguém que conheça o terreno e defenda os seus interesses.
+
+Ajudo-o a validar a operação, antecipar licenças e riscos e coordenar a execução.
+
+IMPLANTAÇÃO
+
+### Empresa industrial ou tecnológica
+
+Quer abrir uma fábrica, uma sede ou uma atividade regulada e ainda não tem uma equipa local que o leve a cabo.
+
+Ajudo-o a escolher a localização, organizar as autorizações e montar a equipa de especialistas.
+
+DESBLOQUEIO
+
+### Empresa que já opera em Espanha
+
+Tem um projeto parado: uma licença que não sai, um seguro que ninguém dá, um fornecedor que não responde.
+
+Ajudo-o a desbloqueá-lo, reordenar prioridades e levá-lo até ao fim.
+
+O seu caso não encaixa exatamente? Conte-mo na mesma.
+
+Conte-me o seu caso
 
 EM RESUMO
 
@@ -98,7 +178,7 @@ Fonte · BOE ↗
 
 INVESTIMENTO →LOCALIZAÇÃO →ENERGIA →LICENÇAS →CONSTRUÇÃO →OPERAÇÃO
 
-06 · MÉTODO COUNTRY PARTNER
+MÉTODO COUNTRY PARTNER
 
 Não precisa de mais camadas.Precisa de alguém que assuma a responsabilidade.
 
@@ -110,33 +190,33 @@ LIGA-ME
 
 NEGÓCIO JURÍDICO TÉCNICO RISCO
 
-01 · LISTEN — O que se passa realmente?
+01 · OUVIR — O que se passa realmente?
 
-01 · LISTEN
+01 · OUVIR
 
 ### Perceber o problema real.
 
 Não parto de um entregável padrão. Parto do que quer alcançar, do que correu mal, do prazo que tem e da decisão que precisa de tomar.
 
-02 · TRIAGE
+02 · PRIORIZAR
 
 ### Separar ruído de risco.
 
 Identifico o que pode bloquear, atrasar, encarecer ou inviabilizar o projeto e o que pode resolver-se sem consumir a sua atenção.
 
-03 · MOBILISE
+03 · MOBILIZAR
 
 ### Ativar a capacidade certa.
 
 Advogados, engenharia, ambiente, seguros, fiscalidade, laboratório, imobiliário ou um especialista que ainda não esteja na nossa rede.
 
-04 · CONTROL
+04 · CONTROLAR
 
 ### Coordenar e validar.
 
 Centralizo a conversa estratégica, faço o acompanhamento e evito que cada fornecedor otimize apenas a sua pequena parcela.
 
-05 · DECIDE
+05 · DECIDIR
 
 ### Transformar complexidade numa decisão.
 
@@ -162,27 +242,43 @@ Localização Energia Água IDE Fiscalidade Licenciamento Ambiental Engenharia S
 
 VOCÊ Não coordena doze fornecedores. Liga-me a mim.
 
-COMO É TRABALHAR EM CONJUNTO
+COMO COMEÇAMOS
 
-## Uma relação contínua, não um relatório que acaba na sua caixa de entrada.
+## Assim são os seus primeiros 90 dias comigo.
 
-### Alinhamo-nos.
+Uma relação contínua, não um relatório que acaba na sua caixa de correio. É isto que acontece a partir do momento em que me liga.
 
-Percebo o investimento, o objetivo, quem decide, o que está em jogo e o que espera cada parte.
+- Semana 1
 
-MANDATO INICIAL · 6 MESES
+### Perceber e mapear
 
-### Falamos a sério.
+Uma sessão a fundo para perceber o objetivo, quem decide e o que está em jogo. Saímos com um mapa de decisões, riscos e pessoas.
 
-Revisão estratégica quinzenal e contacto direto por telefone, WhatsApp e e-mail. Se surgir algo importante, não esperamos pela reunião seguinte.
+Fica com: o mapa do projeto
 
-ACESSO SÉNIOR · SEM CAMADAS JÚNIOR
+- Semanas 2–4
 
-### Mexemos com Espanha.
+### Priorizar e ativar
 
-Ativo, coordeno e valido as pessoas necessárias para que o seu projeto avance e mantenha uma única conversa executiva.
+Ordeno o que é urgente e o que pode esperar, e ativo os especialistas necessários com âmbito e orçamento aprovados por si.
 
-RENOVAÇÃO · TRIMESTRAL
+Fica com: um plano de prioridades
+
+- Meses 2–3
+
+### Executar e controlar
+
+Revisão quinzenal, contacto direto por telefone, WhatsApp e email, e acompanhamento de cada frente para que todos puxem para o mesmo lado.
+
+Fica com: decisões a tempo
+
+- Dia 90
+
+### Balanço e fase seguinte
+
+Revemos o que foi conseguido e o que vem a seguir. O mandato inicial é de seis meses e depois renova-se por trimestres.
+
+Mandato inicial · 6 meses
 
 QUANDO AS COISAS SE COMPLICAM
 
@@ -190,7 +286,7 @@ QUANDO AS COISAS SE COMPLICAM
 
 Experiências reais descritas de forma deliberadamente genérica e anónima.
 
-RISCO & SEGUROS
+SEGUROS E RISCO
 
 ### “A nossa atividade praticamente não é segurável.”
 
@@ -198,7 +294,7 @@ Uma empresa precisava de coberturas que o mercado convencional não oferecia. Pr
 
 Do que precisavam: alguém que soubesse onde procurar e como mexer as peças.
 
-LICENCIAMENTO AMBIENTAL
+LICENÇAS AMBIENTAIS
 
 ### “A Administração pede um modelo de dispersão. Temos sete dias.”
 
@@ -206,7 +302,7 @@ Num projeto com um calendário extremamente apertado, foi preciso perceber o req
 
 Do que precisavam: rapidez com critério, não mais uma reunião.
 
-INOVAÇÃO / DNSH
+INOVAÇÃO · DNSH
 
 ### “Precisamos de uma verificação independente em poucos dias.”
 
@@ -396,13 +492,13 @@ COMO SE ESTRUTURA O DINHEIRO
 
 ### Três camadas. Cada uma remunera algo diferente.
 
-#### Monthly mandate
+#### Mandato mensal
 
 Desde 3.000 €/mês
 
 Paga o acesso, o critério, a disponibilidade e a direção continuada do mandato.
 
-#### Execution workstreams
+#### Trabalhos de execução
 
 Conforme a necessidade
 
@@ -458,7 +554,7 @@ A rede, as negociações e a coordenação fazem parte do valor do mandato. A es
 
 ✕ Precisa de um fornecedor isolado, não de um Country Partner.
 
-13 · QUEM ESTÁ POR TRÁS
+QUEM ESTÁ POR TRÁS
 
 ## Abilio Caetano
 
