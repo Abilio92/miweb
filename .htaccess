@@ -1,0 +1,56 @@
+# abiliocaetano.online/spain-business-partner/ · web estática dentro de la carpeta del mismo nombre.
+# El WordPress de la raíz no se ve afectado: este archivo solo rige dentro de esta carpeta.
+DirectoryIndex index.html
+Options -Indexes
+ErrorDocument 404 /spain-business-partner/404.html
+
+AddType "text/markdown; charset=utf-8" .md
+AddType image/webp .webp
+AddType image/svg+xml .svg
+AddCharset utf-8 .txt .xml .json .html .css .js
+
+RewriteEngine On
+RewriteBase /spain-business-partner/
+
+# HTTPS y dominio sin www.
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://abiliocaetano.online/spain-business-partner/$1 [R=301,L]
+
+# Nada interno es público.
+RewriteRule ^(tools|\.git|\.claude)(/|$) - [F,L]
+RewriteRule ^(README\.md|\.gitignore|hola\.txt|secretos\.txt|\.vercel-trigger)$ - [F,L]
+
+# Agentes: Accept: text/markdown -> index.md de la carpeta.
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteCond %{REQUEST_FILENAME}index.md -f
+RewriteRule ^(.*/)?$ $1index.md [L]
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Strict-Transport-Security "max-age=31536000"
+
+  <FilesMatch "^index\.(html|md)$">
+    Header merge Vary Accept
+    Header set Link '<index.md>; rel="alternate"; type="text/markdown", </spain-business-partner/llms.txt>; rel="describedby"; type="text/plain", </spain-business-partner/sitemap.xml>; rel="sitemap"; type="application/xml"'
+  </FilesMatch>
+  <FilesMatch "\.md$">
+    Header set X-Robots-Tag "noindex"
+  </FilesMatch>
+  <FilesMatch "^llms\.txt$">
+    Header set Access-Control-Allow-Origin "*"
+  </FilesMatch>
+  <FilesMatch "\.(webp|jpg|png|svg|css|js)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "public, max-age=600"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/markdown text/plain application/xml image/svg+xml
+</IfModule>

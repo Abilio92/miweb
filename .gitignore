@@ -1,2 +1,4 @@
 secretos.txt
 node_modules/
+
+.claude/

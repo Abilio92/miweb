@@ -1,0 +1,33 @@
+# Abilio Caetano · Business Partner in Spain (Country Partner)
+
+> Abilio Caetano Barrera (Seville, Spain) acts as Country Partner for foreign investors and international companies that want to invest, build or operate in Spain: one senior point of contact who coordinates permits, specialists (legal, technical, tax, environmental) and execution. Mandate from €3,000/month plus taxes, initial six-month commitment. Works in English and Spanish.
+
+Key facts:
+
+- Service: Country Partner Mandate (direct access, fortnightly review, senior judgement, vetted network of specialists in Spain). Specialist workstreams and success fees are agreed separately.
+- Strongest sectors: industry, regulated activities, environment, waste, infrastructure and energy.
+- Location: Seville and Madrid, covering all of Spain.
+- Contact: hola@abiliocaetano.online · +34 600 807 236 (phone and WhatsApp) · https://www.linkedin.com/in/abilio-caetano/
+- Reputation: 12 professional recommendations published on LinkedIn.
+- Languages of this site: English (default), Spanish, German, Portuguese and Simplified Chinese.
+
+Every page has a Markdown version: request the URL with `Accept: text/markdown` or append `index.md` to the path.
+
+## Pages
+
+- [Business partner in Spain (English)](https://abiliocaetano.online/spain-business-partner/index.md): what a Country Partner is, method, fees, cases, who Abilio Caetano is and FAQ
+- [Socio de negocios en España (Español)](https://abiliocaetano.online/spain-business-partner/es/index.md)
+- [Geschäftspartner in Spanien (Deutsch)](https://abiliocaetano.online/spain-business-partner/de/index.md)
+- [Parceiro de negócios em Espanha (Português)](https://abiliocaetano.online/spain-business-partner/pt/index.md)
+- [西班牙商业合作伙伴（简体中文）](https://abiliocaetano.online/spain-business-partner/zh/index.md)
+
+## Legal (Spanish)
+
+- [Aviso legal](https://abiliocaetano.online/spain-business-partner/aviso-legal/index.md): owner, tax ID and terms of use
+- [Política de privacidad](https://abiliocaetano.online/spain-business-partner/privacidad/index.md): contact form data and rights
+- [Política de cookies](https://abiliocaetano.online/spain-business-partner/cookies/index.md): this section uses no cookies
+
+## Optional
+
+- [Sitemap](https://abiliocaetano.online/spain-business-partner/sitemap.xml)
+- [Blog and rest of the site (Spanish)](https://abiliocaetano.online/llms.txt)
