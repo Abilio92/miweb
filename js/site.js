@@ -66,3 +66,11 @@ function closeChat(){panel?.classList.remove('open');back?.classList.remove('ope
 $$('[data-open-chat]').forEach(x=>x.addEventListener('click',openChat));
 $$('[data-close-chat]').forEach(x=>x.addEventListener('click',closeChat));
 })();
+
+// Selector de idiomas: se cierra al pulsar fuera o con Escape.
+document.addEventListener('click', e => {
+  document.querySelectorAll('details.lang-menu[open]').forEach(d => { if (!d.contains(e.target)) d.removeAttribute('open'); });
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') document.querySelectorAll('details.lang-menu[open]').forEach(d => d.removeAttribute('open'));
+});

@@ -1,6 +1,6 @@
 # Abilio Caetano · Business Partner in Spain (Country Partner)
 
-> Abilio Caetano Barrera (Seville, Spain) acts as Country Partner for foreign investors and international companies that want to invest, build or operate in Spain: one senior point of contact who coordinates permits, specialists (legal, technical, tax, environmental) and execution. Mandate from €3,000/month plus taxes, initial six-month commitment. Works in English and Spanish.
+> Abilio Caetano Barrera (Seville, Spain) acts as Country Partner for foreign investors and international companies that want to invest, build or operate in Spain: one senior point of contact who coordinates permits, specialists (legal, technical, tax, environmental) and execution. Paid through a monthly retainer sized to what each project needs (six-month minimum, then renewable three-month extensions); also open to joining new ventures as a partner, with capital or as Country Manager. Works in English and Spanish.
 
 Key facts:
 
@@ -20,12 +20,22 @@ Every page has a Markdown version: request the URL with `Accept: text/markdown` 
 - [Geschäftspartner in Spanien (Deutsch)](https://abiliocaetano.online/spain-business-partner/de/index.md)
 - [Parceiro de negócios em Espanha (Português)](https://abiliocaetano.online/spain-business-partner/pt/index.md)
 - [西班牙商业合作伙伴（简体中文）](https://abiliocaetano.online/spain-business-partner/zh/index.md)
+- [Partenaire d’affaires en Espagne (Français)](https://abiliocaetano.online/spain-business-partner/fr/index.md)
+- [Zakenpartner in Spanje (Nederlands)](https://abiliocaetano.online/spain-business-partner/nl/index.md)
+- [Бизнес-партнёр в Испании (Русский)](https://abiliocaetano.online/spain-business-partner/ru/index.md)
+- [شريك أعمال في إسبانيا (العربية)](https://abiliocaetano.online/spain-business-partner/ar/index.md)
+- [スペインのビジネスパートナー（日本語）](https://abiliocaetano.online/spain-business-partner/ja/index.md)
+- [스페인 비즈니스 파트너 (한국어)](https://abiliocaetano.online/spain-business-partner/ko/index.md)
 
 ## Legal (Spanish)
 
 - [Aviso legal](https://abiliocaetano.online/spain-business-partner/aviso-legal/index.md): owner, tax ID and terms of use
 - [Política de privacidad](https://abiliocaetano.online/spain-business-partner/privacidad/index.md): contact form data and rights
 - [Política de cookies](https://abiliocaetano.online/spain-business-partner/cookies/index.md): this section uses no cookies
+
+## Agents
+
+- [MCP server card](https://abiliocaetano.online/spain-business-partner/mcp/server-card): read-only MCP server (Streamable HTTP) at https://abiliocaetano.online/spain-business-partner/mcp/index.php with tools get_overview, get_services_and_fees, get_contact and get_faq
 
 ## Optional
 

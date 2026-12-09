@@ -1,0 +1,13 @@
+# Descubrimiento para agentes. Solo cabeceras: no afecta a acme-challenge.
+<IfModule mod_mime.c>
+  AddType "application/json; charset=utf-8" .json
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "^(ai-catalog|server-card)\.json$">
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET"
+    Header set Access-Control-Allow-Headers "Content-Type, If-None-Match"
+    Header set Access-Control-Expose-Headers "ETag"
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
+</IfModule>

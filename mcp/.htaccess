@@ -1,0 +1,4 @@
+# Servidor MCP de solo lectura. Sin RewriteEngine aqui: con reescrituras el CDN rompe los POST.
+DirectoryIndex index.php
+Options -Indexes
+

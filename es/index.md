@@ -1,6 +1,6 @@
 # Abilio Caetano · Country Partner para invertir y operar en España
 
-> Abilio Caetano Barrera es un empresario y advisor con base en Sevilla que actúa como Country Partner de inversores y empresas internacionales en España: un único interlocutor senior que entiende el problema, decide qué especialistas hacen falta, los coordina y se queda hasta resolverlo. Mandato desde 3.000 € al mes más impuestos, con compromiso inicial de seis meses. Trabaja en español e inglés.
+> Abilio Caetano Barrera es un empresario y advisor con base en Sevilla que actúa como Country Partner de inversores y empresas internacionales en España: un único interlocutor senior que entiende el problema, decide qué especialistas hacen falta, los coordina y se queda hasta resolverlo. Trabaja con una iguala mensual ajustada a lo que necesite cada proyecto, con compromiso mínimo de seis meses y prórrogas trimestrales, y está abierto a entrar como socio (con capital o como Country Manager). Trabaja en español e inglés.
 
 URL: https://abiliocaetano.online/spain-business-partner/es/
 Última revisión: 7 de diciembre de 2026
@@ -10,7 +10,8 @@ URL: https://abiliocaetano.online/spain-business-partner/es/
 - **Qué es:** Country Partner externo en España. No vende informes ni horas de consultores junior: vende criterio senior, acceso directo, coordinación y capacidad de reacción.
 - **Para quién:** inversores, fondos, founders y compañías internacionales que quieren invertir, abrir, comprar, construir o expandir un negocio en España.
 - **Acceso:** directo con Abilio por teléfono, WhatsApp y correo; revisión estratégica quincenal de 30 minutos y contacto inmediato ante situaciones críticas.
-- **Precio:** mandato desde 3.000 € al mes más impuestos; compromiso inicial de 6 meses y renovación trimestral.
+- **Honorarios:** iguala mensual, mayor o menor según lo que necesite el proyecto; compromiso mínimo de 6 meses y después prórrogas trimestrales renovables.
+- **Socio, no solo proveedor:** abierto a nuevos negocios aportando capital, como Country Manager o con la fórmula que se le proponga.
 - **Idiomas:** español e inglés.
 - **Dónde:** Sevilla y Madrid, con cobertura en toda España.
 - **Sectores con más experiencia:** industria, actividades reguladas, medio ambiente, residuos, infraestructuras, energía y proyectos técnicos complejos.
@@ -59,11 +60,19 @@ Una sola dependencia no detectada puede mover toda una inversión. Algunos ejemp
 
 ## Cómo se estructura el dinero
 
-- **Monthly mandate (desde 3.000 €/mes):** paga el acceso, el criterio, la disponibilidad y la dirección continuada.
+- **Iguala mensual (según el proyecto):** paga el acceso, el criterio, la disponibilidad y la dirección continuada. Compromiso mínimo de seis meses y prórrogas trimestrales renovables.
 - **Execution workstreams (según necesidad):** legal, ingeniería, medio ambiente, seguros, fiscal, laboratorio u otros servicios, presupuestados antes de activarse.
 - **Success fee (resultado acordado):** solo cuando tiene sentido; ligado a un hito objetivo y medible definido al inicio. No es un porcentaje automático del capital invertido.
 
 Caetano coordina la inversión, no la financia: todo trabajo externo requiere alcance y presupuesto aprobados, y los costes de terceros se fondean antes o por hitos.
+
+## También como socio, no como proveedor
+
+Si el proyecto lo merece, Caetano no tiene por qué estar al otro lado de una factura. Está abierto a nuevos negocios en España:
+
+- **Aportando capital:** entra en el capital del proyecto o de la sociedad que lo desarrolle en España.
+- **Como Country Manager:** asume la dirección en España: abrir mercado, montar el equipo, tratar con la Administración y responder ante los socios.
+- **Con la fórmula que se le proponga:** joint venture, participación ligada a objetivos, consejo o representación.
 
 ## Situaciones reales (anónimas)
 
@@ -92,7 +101,9 @@ Si una empresa vinculada interviene en un mandato, se comunica; si la mejor opci
 
 ## Preguntas frecuentes
 
-**¿Cuánto cuesta tenerte como Country Partner?** El mandato parte de 3.000 € al mes más impuestos, con un compromiso inicial de seis meses y renovaciones trimestrales. El precio final depende de la dedicación y la complejidad del proyecto.
+**¿Cómo se paga el mandato?** Con una iguala mensual, mayor o menor según lo que necesite el proyecto: dedicación, complejidad y ritmo. El compromiso mínimo es de seis meses y después se prorroga por trimestres renovables. La cifra se fija tras la primera conversación.
+
+**¿Puedes entrar como socio en lugar de como proveedor?** Sí. Está abierto a nuevos negocios: aportando capital, asumiendo un rol clave como Country Manager o con la fórmula que se le proponga.
 
 **¿El retainer incluye abogados, ingenieros o estudios técnicos?** No. El mandato remunera dirección, criterio, acceso y coordinación. Los workstreams especializados se presupuestan aparte antes de activarse.
 

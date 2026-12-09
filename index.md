@@ -114,9 +114,9 @@ MODEL: External Country Partner
 
 ACCESS: Directly with me
 
-MANDATE: From €3,000/month
+FEES: Tailored monthly retainer
 
-INITIAL COMMITMENT: 6 months
+COMMITMENT: 6 months minimum + 3-month extensions
 
 REVIEW: Every two weeks + whenever needed
 
@@ -468,7 +468,7 @@ COUNTRY PARTNER MANDATE
 
 A senior, ongoing relationship so you have someone you trust to call, with the ability to mobilise the right structure whenever the project needs it.
 
-MONTHLY MANDATE From €3,000 + applicable taxes INITIAL COMMITMENT 6 months then renewed every 3 months Discuss your project
+MONTHLY RETAINER Tailored larger or smaller depending on what your project needs MINIMUM COMMITMENT 6 months then renewable three-month extensions Discuss your project
 
 WHAT THE MANDATE INCLUDES
 
@@ -492,9 +492,9 @@ HOW THE MONEY IS STRUCTURED
 
 ### Three layers. Each one pays for something different.
 
-#### Monthly mandate
+#### Monthly retainer
 
-From €3,000/month
+Depends on the project
 
 Pays for access, judgement, availability and ongoing leadership of the mandate.
 
@@ -525,6 +525,34 @@ prioritises · negotiates · coordinates · validates
 WHEN NEEDED Specialists
 
 in-house or external
+
+BEYOND THE MANDATE
+
+## I can also be your partner, not your supplier.
+
+If the project deserves it, I don't have to sit on the other side of an invoice. I am open to new businesses in Spain and to whatever proposal you want to make.
+
+CAPITAL
+
+### Contributing capital
+
+I invest in the project or in the company that develops it in Spain, with my money and my time.
+
+COUNTRY MANAGER
+
+### In a key operating role
+
+I take charge in Spain: opening the market, building the team, dealing with the authorities and answering to the partners.
+
+YOUR PROPOSAL
+
+### Under the structure you suggest
+
+Joint venture, equity tied to milestones, board seat or representation. If it makes business sense, let's talk.
+
+I am open to anything that makes sense. The conversation starts the same way: tell me about the project.
+
+Propose a collaboration
 
 0 FINANCING
 
@@ -610,9 +638,13 @@ A Country Partner is a senior, independent point of contact who represents a for
 
 From Seville and Madrid, covering all of Spain. I work in English and Spanish, and you deal with me directly by phone, WhatsApp and email.
 
-**How much does it cost to have you as Country Partner?**
+**How is the mandate paid?**
 
-The mandate starts at €3,000 per month plus taxes, with an initial six-month commitment and quarterly renewals. The final fee depends on the level of involvement and the complexity of the project.
+Through a monthly retainer, larger or smaller depending on what the project needs: time, complexity and pace. The minimum commitment is six months, followed by renewable three-month extensions. We set the figure together after our first conversation.
+
+**Can you come in as a partner rather than a supplier?**
+
+Yes. I am open to new businesses: contributing capital, taking on a key role as Country Manager or under whatever structure you propose. If the project makes sense, let's talk.
 
 **What does “direct access” really mean?**
 

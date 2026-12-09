@@ -114,9 +114,9 @@ MODELL: Externer Country Partner
 
 ZUGANG: Direkt mit mir
 
-MANDAT: Ab 3.000 €/Monat
+VERGÜTUNG: Monatliches Retainer nach Maß
 
-ANFÄNGLICHE BINDUNG: 6 Monate
+BINDUNG: Mind. 6 Monate + Verlängerung um je 3
 
 ABSTIMMUNG: Alle zwei Wochen + bei Bedarf
 
@@ -468,7 +468,7 @@ COUNTRY PARTNER MANDAT
 
 Eine erfahrene, kontinuierliche Zusammenarbeit, damit Sie jemanden haben, dem Sie vertrauen und den Sie anrufen können – mit der Fähigkeit, die passende Struktur zu mobilisieren, wenn das Projekt es braucht.
 
-MONATLICHES MANDAT Ab 3.000 € + anfallende Steuern ANFÄNGLICHE BINDUNG 6 Monate danach Verlängerung alle 3 Monate Über Ihr Projekt sprechen
+MONATLICHES RETAINER Nach Maß höher oder niedriger, je nachdem, was Ihr Projekt braucht MINDESTBINDUNG 6 Monate danach verlängerbare Dreimonatszeiträume Über Ihr Projekt sprechen
 
 WAS DAS MANDAT UMFASST
 
@@ -492,9 +492,9 @@ WIE DAS HONORAR AUFGEBAUT IST
 
 ### Drei Ebenen. Jede vergütet etwas anderes.
 
-#### Monatsmandat
+#### Monatliches Retainer
 
-Ab 3.000 €/Monat
+Je nach Projekt
 
 Vergütet Zugang, Urteilsvermögen, Verfügbarkeit und die laufende Steuerung des Mandats.
 
@@ -525,6 +525,34 @@ priorisiert · verhandelt · koordiniert · prüft
 BEI BEDARF Spezialisten
 
 intern oder extern
+
+ÜBER DAS MANDAT HINAUS
+
+## Ich kann auch Ihr Partner sein, nicht Ihr Dienstleister.
+
+Wenn das Projekt es verdient, muss ich nicht auf der anderen Seite einer Rechnung stehen. Ich bin offen für neue Geschäfte in Spanien und für jeden Vorschlag, den Sie mir machen möchten.
+
+KAPITAL
+
+### Mit Kapital
+
+Ich beteilige mich am Projekt oder an der Gesellschaft, die es in Spanien umsetzt – mit meinem Geld und meiner Zeit.
+
+COUNTRY MANAGER
+
+### In einer Schlüsselrolle im Betrieb
+
+Ich übernehme die Leitung in Spanien: Markt erschließen, Team aufbauen, mit den Behörden verhandeln und gegenüber den Partnern Verantwortung tragen.
+
+IHR VORSCHLAG
+
+### In der Form, die Sie mir vorschlagen
+
+Joint Venture, zielgebundene Beteiligung, Beiratssitz oder Vertretung. Wenn es geschäftlich Sinn ergibt, sprechen wir darüber.
+
+Ich bin offen für alles, was Sinn ergibt. Das Gespräch beginnt immer gleich: Erzählen Sie mir vom Projekt.
+
+Zusammenarbeit vorschlagen
 
 0 FINANZIERUNG
 
@@ -610,9 +638,13 @@ Ein Country Partner ist ein erfahrener, unabhängiger Ansprechpartner, der die I
 
 Von Sevilla und Madrid aus, für ganz Spanien. Ich arbeite auf Englisch und Spanisch, und Sie sprechen direkt mit mir – per Telefon, WhatsApp und E-Mail.
 
-**Was kostet es, Sie als Country Partner zu haben?**
+**Wie wird das Mandat vergütet?**
 
-Das Mandat beginnt bei 3.000 € pro Monat zzgl. Steuern, mit einer anfänglichen Bindung von sechs Monaten und quartalsweiser Verlängerung. Der endgültige Preis hängt vom Umfang und von der Komplexität des Projekts ab.
+Über ein monatliches Retainer, höher oder niedriger je nach Bedarf des Projekts: Einsatz, Komplexität und Tempo. Die Mindestbindung beträgt sechs Monate, danach verlängert es sich um jeweils drei Monate. Die Höhe legen wir nach unserem ersten Gespräch gemeinsam fest.
+
+**Können Sie als Partner statt als Dienstleister einsteigen?**
+
+Ja. Ich bin offen für neue Geschäfte: mit Kapital, in einer Schlüsselrolle als Country Manager oder in der Form, die Sie mir vorschlagen. Wenn das Projekt Sinn ergibt, sprechen wir darüber.
 
 **Was bedeutet „direkter Zugang“ konkret?**
 

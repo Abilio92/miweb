@@ -114,9 +114,9 @@ MODELO: Country Partner externo
 
 ACESSO: Diretamente comigo
 
-MANDATO: Desde 3.000 €/mês
+HONORÁRIOS: Avença mensal à medida
 
-COMPROMISSO INICIAL: 6 meses
+COMPROMISSO: Mínimo 6 meses + prorrogações de 3
 
 REVISÃO: Quinzenal + sempre que necessário
 
@@ -468,7 +468,7 @@ COUNTRY PARTNER MANDATE
 
 Uma relação sénior e continuada para ter alguém de confiança a quem ligar, com capacidade para mobilizar a estrutura adequada quando o projeto precisar.
 
-MANDATO MENSAL Desde 3.000 € + impostos aplicáveis COMPROMISSO INICIAL 6 meses renovação posterior de 3 em 3 meses Falar sobre o seu projeto
+AVENÇA MENSAL À medida maior ou menor consoante o que o seu projeto precise COMPROMISSO MÍNIMO 6 meses depois, prorrogações trimestrais renováveis Falar sobre o seu projeto
 
 O QUE INCLUI O MANDATO
 
@@ -492,9 +492,9 @@ COMO SE ESTRUTURA O DINHEIRO
 
 ### Três camadas. Cada uma remunera algo diferente.
 
-#### Mandato mensal
+#### Avença mensal
 
-Desde 3.000 €/mês
+Consoante o projeto
 
 Paga o acesso, o critério, a disponibilidade e a direção continuada do mandato.
 
@@ -525,6 +525,34 @@ prioriza · negoceia · coordena · valida
 QUANDO É PRECISO Especialistas
 
 próprios ou externos
+
+PARA ALÉM DO MANDATO
+
+## Também posso ser seu sócio, não seu fornecedor.
+
+Se o projeto o merecer, não tenho de estar do outro lado de uma fatura. Estou aberto a novos negócios em Espanha e à proposta que me queira fazer.
+
+CAPITAL
+
+### Com capital
+
+Entro no capital do projeto ou da sociedade que o desenvolva em Espanha, com o meu dinheiro e o meu tempo.
+
+COUNTRY MANAGER
+
+### Com um papel-chave na operação
+
+Assumo a direção em Espanha: abrir mercado, montar a equipa, tratar com a Administração e responder perante os sócios.
+
+A SUA PROPOSTA
+
+### Na fórmula que me propuser
+
+Joint venture, participação ligada a objetivos, conselho ou representação. Se houver sentido de negócio, falamos.
+
+Estou aberto a tudo o que faça sentido. A conversa começa da mesma forma: conte-me o projeto.
+
+Propor uma colaboração
 
 0 FINANCIAMENTO
 
@@ -610,9 +638,13 @@ Um Country Partner é um interlocutor sénior e externo que representa os intere
 
 A partir de Sevilha e Madrid, com cobertura em toda a Espanha. Trabalho em inglês e espanhol, e o contacto é feito diretamente comigo por telefone, WhatsApp e e-mail.
 
-**Quanto custa tê-lo como Country Partner?**
+**Como é pago o mandato?**
 
-O mandato começa nos 3.000 € por mês, mais impostos, com um compromisso inicial de seis meses e renovações trimestrais. O preço final depende do nível de dedicação e da complexidade do projeto.
+Através de uma avença mensal, maior ou menor consoante o que o projeto precise: dedicação, complexidade e ritmo. O compromisso mínimo é de seis meses e depois prorroga-se por trimestres renováveis. O valor fixamo-lo juntos depois da primeira conversa.
+
+**Pode entrar como sócio em vez de fornecedor?**
+
+Sim. Estou aberto a novos negócios: com capital, assumindo um papel-chave como Country Manager ou na fórmula que me propuser. Se o projeto fizer sentido, falamos.
 
 **O que significa realmente “acesso direto”?**
 

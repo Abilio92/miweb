@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "online.abiliocaetano/country-partner",
+  "title": "Abilio Caetano · Country Partner in Spain",
+  "version": "1.0.0",
+  "description": "Read-only facts on Abilio Caetano's Country Partner service in Spain: services, fees, FAQ, contact.",
+  "websiteUrl": "https://abiliocaetano.online/spain-business-partner/",
+  "icons": [
+    {
+      "src": "https://abiliocaetano.online/spain-business-partner/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://abiliocaetano.online/spain-business-partner/mcp/index.php",
+      "supportedProtocolVersions": ["2025-11-25", "2025-06-18", "2025-03-26"]
+    }
+  ],
+  "capabilities": {
+    "tools": { "listChanged": false },
+    "resources": { "subscribe": false, "listChanged": false }
+  },
+  "_meta": {
+    "online.abiliocaetano/auth": "none",
+    "online.abiliocaetano/readOnly": true,
+    "online.abiliocaetano/tools": ["get_overview", "get_services_and_fees", "get_contact", "get_faq"]
+  }
+}

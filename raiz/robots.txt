@@ -1,0 +1,10 @@
+# abiliocaetano.online
+# Mismas reglas que el robots.txt virtual de Yoast, más Content-Signal
+# (https://contentsignals.org/). Para volver al de Yoast, borra este archivo.
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Disallow:
+
+Sitemap: https://abiliocaetano.online/sitemap_index.xml
+Sitemap: https://abiliocaetano.online/spain-business-partner/sitemap.xml

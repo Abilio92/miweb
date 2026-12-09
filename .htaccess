@@ -7,6 +7,7 @@ ErrorDocument 404 /spain-business-partner/404.html
 AddType "text/markdown; charset=utf-8" .md
 AddType image/webp .webp
 AddType image/svg+xml .svg
+AddDefaultCharset UTF-8
 AddCharset utf-8 .txt .xml .json .html .css .js
 
 RewriteEngine On
@@ -18,8 +19,11 @@ RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^(.*)$ https://abiliocaetano.online/spain-business-partner/$1 [R=301,L]
 
 # Nada interno es público.
-RewriteRule ^(tools|\.git|\.claude)(/|$) - [F,L]
+RewriteRule ^(tools|raiz|\.git|\.claude)(/|$) - [F,L]
 RewriteRule ^(README\.md|\.gitignore|hola\.txt|secretos\.txt|\.vercel-trigger)$ - [F,L]
+
+# Servidor MCP (solo lectura). Endpoint: /mcp/index.php (el CDN rompe los POST a /mcp/).
+RewriteRule ^mcp/server-card/?$ mcp/index.php?card=1 [L,QSA]
 
 # Agentes: Accept: text/markdown -> index.md de la carpeta.
 RewriteCond %{HTTP_ACCEPT} text/markdown [NC]

@@ -1,0 +1,10 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:abiliocaetano.online:mcp:country-partner",
+      "type": "application/mcp-server-card+json",
+      "url": "https://abiliocaetano.online/spain-business-partner/mcp/server-card"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 """Web multidioma a partir de una sola plantilla en español.
 
   python tools/i18n/traducir.py extraer   -> tools/i18n/textos.es.json (id -> texto en español)
-  python tools/i18n/traducir.py generar   -> index.html (en), es/, de/, pt/, zh/
+  python tools/i18n/traducir.py generar   -> index.html (en), es/, de/, fr/, pt/, nl/, ru/, ar/, zh/, ja/, ko/ y sitemap.xml
 
 Cada idioma tiene su archivo tools/i18n/<idioma>.json con los mismos ids que textos.es.json.
 Si falta una traducción, la generación se detiene y dice cuál.
@@ -19,7 +19,13 @@ IDIOMAS = {
     "es": {"ruta": "es/", "hreflang": "es", "og": "es_ES", "nombre": "ES", "titulo": "Español"},
     "de": {"ruta": "de/", "hreflang": "de", "og": "de_DE", "nombre": "DE", "titulo": "Deutsch"},
     "pt": {"ruta": "pt/", "hreflang": "pt", "og": "pt_PT", "nombre": "PT", "titulo": "Português"},
+    "fr": {"ruta": "fr/", "hreflang": "fr", "og": "fr_FR", "nombre": "FR", "titulo": "Français"},
+    "nl": {"ruta": "nl/", "hreflang": "nl", "og": "nl_NL", "nombre": "NL", "titulo": "Nederlands"},
+    "ru": {"ruta": "ru/", "hreflang": "ru", "og": "ru_RU", "nombre": "RU", "titulo": "Русский"},
+    "ar": {"ruta": "ar/", "hreflang": "ar", "og": "ar_AR", "nombre": "AR", "titulo": "العربية", "dir": "rtl"},
     "zh": {"ruta": "zh/", "hreflang": "zh-Hans", "og": "zh_CN", "nombre": "中文", "titulo": "简体中文"},
+    "ja": {"ruta": "ja/", "hreflang": "ja", "og": "ja_JP", "nombre": "日本語", "titulo": "日本語"},
+    "ko": {"ruta": "ko/", "hreflang": "ko", "og": "ko_KR", "nombre": "한국어", "titulo": "한국어"},
 }
 X_DEFAULT = "en"
 
@@ -109,9 +115,21 @@ def selector(lang):
         for k, v in IDIOMAS.items())
     return f'<nav class="lang-switch" aria-label="Language">{enlaces}</nav>'
 
+def selector_menu(lang):
+    """Desplegable de la cabecera: con 11 idiomas la lista plana no cabe."""
+    enlaces = "".join(
+        f'<a href="{BASE}{v["ruta"]}" hreflang="{v["hreflang"]}" lang="{v["hreflang"]}"'
+        + (' aria-current="page"' if k == lang else "") + f'>{v["titulo"]}</a>'
+        for k, v in IDIOMAS.items())
+    icono = ('<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">'
+             '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>')
+    return (f'<details class="lang-menu"><summary aria-label="Language">{icono}<span>{IDIOMAS[lang]["nombre"]}</span></summary>'
+            f'<nav class="lang-switch" aria-label="Language">{enlaces}</nav></details>')
+
 def generar():
     es = json.load(open(os.path.join(AQUI, "textos.es.json"), encoding="utf-8"))
     base = plantilla()
+    faq_titulos = {}
     for lang, l in IDIOMAS.items():
         if lang == "es":
             dic = {t: t for t in es.values()}
@@ -128,8 +146,11 @@ def generar():
         html = recorrer(base, fn)
         if desconocidos:
             sys.exit(f"{lang}: textos nuevos sin id; ejecuta «extraer» primero: {desconocidos[:5]}")
-        html = (html.replace("{{LANG}}", l["hreflang"]).replace("{{HEAD_IDIOMA}}", cabecera(lang))
-                    .replace("{{SELECTOR}}", selector(lang)))
+        html = (html.replace("{{LANG}}", l["hreflang"]).replace("{{DIR}}", l.get("dir", "ltr"))
+                    .replace("{{HEAD_IDIOMA}}", cabecera(lang))
+                    .replace("{{SELECTOR_MENU}}", selector_menu(lang)).replace("{{SELECTOR}}", selector(lang)))
+        faq = re.search(r'(?s)<section[^>]*id="faq".*?<h2>(.*?)</h2>', html)
+        if faq: faq_titulos[lang] = re.sub(r"<[^>]+>", "", faq.group(1))
         # La marca lleva a la portada del idioma; la página del JSON-LD es la de este idioma.
         html = html.replace(f'<a href="{BASE}" class="brand"', f'<a href="{BASE}{l["ruta"]}" class="brand"')
         html, n = re.subn(r'("@type": "ProfilePage",\s*"@id": )"[^"]*"(,\s*"url": )"[^"]*"',
@@ -144,6 +165,22 @@ def generar():
         if lang != "es":
             open(os.path.join(ROOT, l["ruta"], "index.md"), "w", encoding="utf-8", newline="\n").write(a_markdown(html, lang))
         print("ok", lang, "->", os.path.relpath(destino, ROOT))
+    # Para el servidor MCP: idiomas y título de la sección de preguntas en cada Markdown.
+    faq_titulos["es"] = "Preguntas frecuentes"   # es/index.md está escrito a mano
+    json.dump({"langs": {k: v["ruta"] for k, v in IDIOMAS.items()}, "faq": faq_titulos},
+              open(os.path.join(ROOT, "mcp", "langs.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    sitemap()
+
+def sitemap():
+    hoy = __import__("datetime").date.today().isoformat()
+    alt = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{v["hreflang"]}" href="{url(k)}"/>' for k, v in IDIOMAS.items())
+    alt += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{url(X_DEFAULT)}"/>'
+    urls = "".join(f"\n  <url>\n    <loc>{url(k)}</loc>\n    <lastmod>{hoy}</lastmod>{alt}\n    <image:image><image:loc>{SITE}{BASE}img/abilio-caetano.jpg</image:loc></image:image>\n  </url>" for k in IDIOMAS)
+    for legal in ("aviso-legal", "privacidad", "cookies"):
+        urls += f"\n  <url>\n    <loc>{SITE}{BASE}{legal}/</loc>\n    <lastmod>{hoy}</lastmod>\n  </url>"
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+           'xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' + urls + "\n</urlset>\n")
+    open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8", newline="\n").write(xml)
 
 def a_markdown(html, lang):
     """Convierte el <main> de la página en Markdown limpio: títulos, párrafos, listas y FAQ."""
@@ -188,7 +225,8 @@ def a_markdown(html, lang):
         if x != previa and not re.fullmatch(r"[\d\s/·→←✓✕+]*", x): lineas.append(x)
         previa = x
     cuerpo = "\n\n".join(lineas)
-    pie = {"en": "Contact", "de": "Kontakt", "pt": "Contacto", "zh": "联系"}[lang]
+    pie = {"en": "Contact", "de": "Kontakt", "pt": "Contacto", "zh": "联系", "fr": "Contact", "nl": "Contact",
+           "ru": "Контакты", "ar": "التواصل", "ja": "お問い合わせ", "ko": "연락처"}[lang]
     return (f"# {titulo}\n\n> {desc}\n\nURL: {url(lang)}\n\n{cuerpo}\n\n## {pie}\n\n"
             "- Email: hola@abiliocaetano.online\n- Phone / WhatsApp: +34 600 807 236\n"
             "- LinkedIn: https://www.linkedin.com/in/abilio-caetano/\n"

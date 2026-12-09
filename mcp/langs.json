@@ -1,0 +1,28 @@
+{
+ "langs": {
+  "en": "",
+  "es": "es/",
+  "de": "de/",
+  "pt": "pt/",
+  "fr": "fr/",
+  "nl": "nl/",
+  "ru": "ru/",
+  "ar": "ar/",
+  "zh": "zh/",
+  "ja": "ja/",
+  "ko": "ko/"
+ },
+ "faq": {
+  "en": "What I would ask if I were in your position.",
+  "es": "Preguntas frecuentes",
+  "de": "Was ich an Ihrer Stelle fragen würde.",
+  "pt": "O que eu perguntaria se estivesse no seu lugar.",
+  "fr": "Ce que je demanderais à votre place.",
+  "nl": "Wat ik zou vragen als ik in uw schoenen stond.",
+  "ru": "Что бы я спросил на вашем месте.",
+  "ar": "ما كنت سأسأله لو كنت مكانك.",
+  "zh": "如果我是您，我会问这些问题。",
+  "ja": "私があなたの立場なら尋ねること。",
+  "ko": "제가 당신이라면 물어볼 것들."
+ }
+}
